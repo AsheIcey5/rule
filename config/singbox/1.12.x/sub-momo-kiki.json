@@ -47,6 +47,18 @@
         "server": "dns_foreign"
       },
       {
+        "domain_suffix": [
+          "googleapis.com",
+          "googleusercontent.com",
+          "gvt1.com",
+          "gvt2.com",
+          "play.google.com",
+          "accounts.google.com"
+        ],
+        "server": "fakeip",
+        "rewrite_ttl": 1
+      },
+      {
         "rule_set": [
           "cn",
           "microsoft-cn",
@@ -464,6 +476,17 @@
         "action": "reject"
       },
       {
+        "domain_suffix": [
+          "googleapis.com",
+          "googleusercontent.com",
+          "gvt1.com",
+          "gvt2.com",
+          "play.google.com",
+          "accounts.google.com"
+        ],
+        "outbound": "🌎 国外域名"
+      },
+      {
         "rule_set": [
           "applications"
         ],
@@ -616,12 +639,6 @@
           "netflixip"
         ],
         "outbound": "🎥 奈飞视频"
-      },
-      {
-        "rule_set": [
-          "mediaip"
-        ],
-        "outbound": "🌍 国外媒体"
       }
     ],
     "rule_set": [
@@ -826,13 +843,6 @@
         "type": "remote",
         "format": "binary",
         "url": "https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/netflixip.srs",
-        "download_detour": "🎯 全球直连"
-      },
-      {
-        "tag": "mediaip",
-        "type": "remote",
-        "format": "binary",
-        "url": "https://gh-proxy.com/https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/mediaip.srs",
         "download_detour": "🎯 全球直连"
       },
       {
