@@ -14,6 +14,9 @@
           "Alita": [
             "10.0.0.3"
           ],
+          "alita.local": "10.0.0.3",
+          "ALITA.local": "10.0.0.3",
+          "Alita.local": "10.0.0.3",
           "R2-NAS": [
             "10.0.0.2"
           ],
@@ -132,6 +135,9 @@
           "alita",
           "ALITA",
           "Alita",
+          "alita.local",
+          "ALITA.local",
+          "Alita.local",
           "R2-NAS",
           "r2-nas",
           "R2-nas",
