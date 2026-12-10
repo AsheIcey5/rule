@@ -2,6 +2,60 @@
   "dns": {
     "servers": [
       {
+        "type": "hosts",
+        "tag": "dns_hosts",
+        "predefined": {
+          "alita": [
+            "10.0.0.3"
+          ],
+          "ALITA": [
+            "10.0.0.3"
+          ],
+          "Alita": [
+            "10.0.0.3"
+          ],
+          "R2-NAS": [
+            "10.0.0.2"
+          ],
+          "r2-nas": [
+            "10.0.0.2"
+          ],
+          "R2-nas": [
+            "10.0.0.2"
+          ],
+          "FN-EVO4": [
+            "10.0.0.4"
+          ],
+          "FN-EVO4-2A7D": [
+            "10.0.0.4"
+          ],
+          "fn-evo4-2a7d": [
+            "10.0.0.4"
+          ],
+          "fn-evo4": [
+            "10.0.0.4"
+          ],
+          "Fn-EVO4": [
+            "10.0.0.4"
+          ],
+          "fnas": [
+            "10.0.0.4"
+          ],
+          "pve": [
+            "10.0.0.254"
+          ],
+          "emby": [
+            "10.0.0.10"
+          ],
+          "host-30": [
+            "10.0.0.30"
+          ],
+          "host-207": [
+            "10.0.0.207"
+          ]
+        }
+      },
+      {
         "tag": "dns_local",
         "type": "udp",
         "server": "223.5.5.5"
@@ -72,6 +126,27 @@
       {
         "query_type": "HTTPS",
         "action": "reject"
+      },
+      {
+        "domain": [
+          "alita",
+          "ALITA",
+          "Alita",
+          "R2-NAS",
+          "r2-nas",
+          "R2-nas",
+          "FN-EVO4",
+          "FN-EVO4-2A7D",
+          "fn-evo4-2a7d",
+          "fn-evo4",
+          "Fn-EVO4",
+          "fnas",
+          "pve",
+          "emby",
+          "host-30",
+          "host-207"
+        ],
+        "server": "dns_hosts"
       },
       {
         "query_type": [
